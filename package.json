@@ -1,6 +1,6 @@
 {
   "name": "domana-opencode",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "description": "Domana Brain plugin for opencode 2: the domana MCP server and the domana-brain skill",
   "type": "module",
   "files": [
